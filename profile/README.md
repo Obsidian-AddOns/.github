@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/Obsidian-AddOns/.github/main/profile/obsidian-addons-logo.png" width="160" alt="Obsidian Add-ons logo">
 </p>
 
-# Obsidian Add-ons
+## Open-source tools for Obsidian
 
 Small, focused open-source tools that make working with Obsidian notes easier.
 
