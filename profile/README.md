@@ -2,10 +2,6 @@
   <img src="https://raw.githubusercontent.com/Obsidian-AddOns/.github/main/profile/obsidian-addons-logo.png" width="160" alt="Obsidian Add-ons logo">
 </p>
 
-## Open-source tools for Obsidian
-
-Small, focused open-source tools that make working with Obsidian notes easier.
-
 ## Projects
 
 ### [Heading Trail](https://github.com/Obsidian-AddOns/obsidian-plugin-headingtrail)
